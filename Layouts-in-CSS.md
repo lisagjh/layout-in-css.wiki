@@ -15,6 +15,8 @@ Ik denk dat een van de belangrijkste dingen die ik heb geleerd van deze opdracht
 
 # Schetsen en uitleg
 
+
+# Advanced Layouts
 ![IMG_3011 normaal](https://github.com/lisagjh/layout-in-css/assets/131701505/6f20f290-b233-47d2-86af-def4098b18e5)
 
 ### advanced layout 1
