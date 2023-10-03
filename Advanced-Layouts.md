@@ -11,6 +11,9 @@ Met de schets en de grid die daarover heen getekend is ben ik de layouts na gaan
 
 ## Integreren en testen
 Ik heb bijna elke keer nadat ik een layout af had, de commit gepusht in github met de naam van de layout als update message.
+Ik denk dat een van de belangrijkste dingen die ik heb geleerd van deze opdracht is het belang van schetsen. Het schetsen van de grids over de layout heen heeft mij heel erg geholpen. 
+
+# Schetsen en uitleg
 
 ![IMG_3011 normaal](https://github.com/lisagjh/layout-in-css/assets/131701505/6f20f290-b233-47d2-86af-def4098b18e5)
 
@@ -21,7 +24,26 @@ Deze had ik vrij snel door. Ik kreeg als tip om `grid-column-start` en `grid-col
 Deze vond ik alweer iets lastiger. Hier heb ik hulp gehad van een tweedejaars. Die vertelde dat je de nav en header als het ware op elkaar moest zetten en roteren, en dat je met behulp van `grid-template-areas` en `". . ."` lege rijen kon maken als het ware. Met deze tips is het uiteindelijk gelukt.
 
 ### advanced layout 3
-Dit is geloof ik de eerste dat ik geen `grid-template-areas` meer heb gebruikt, maar echt alleen `grid-column` en `grid-row` ben gaan gebruiken. Ook heb ik `rid-template-columns: repeat(12, 1fr);` gebruikt in plaats van de 1fr uit te typen.
+Bij deze heb ik geleerd om de z-index te gebruiken. Ook heb ik hier `grid-template-columns: repeat(3, 1fr);` gebruikt in plaats van de 1fr los uit te typen.
+
+### advanced layout 4
+Deze heb ik als laatst gemaakt. Ik wist echt niet hoe ik de elementen zo schuin kon afsnijden als het ware. Ik weet het nog steeds niet. Ik heb dus maar `border-radius` gebruikt op de hoeken. Dit wil ik later nog wel aanpassen, zodra ik de juiste oplossing weet.
 
 ![IMG_3012 normaal](https://github.com/lisagjh/layout-in-css/assets/131701505/ef11218b-f39b-4414-ac5e-50d05c0a6408)
+
+### advanced layout 5
+Hier heb ik weer `grid-row` en `grid-column` gebruikt om de elementen op de juiste plek te krijgen. 
+
+### advanced layout 6
+Hier heb ik weer `grid-row` en `grid-column` en `z-index`gebruikt om de elementen op de juiste plek te krijgen. 
+
+### advanced layout 7
+Deze vond ik weer wat lastiger. Dat kwam vooral doordat bij het roteren van de elementen de dimensies er soms weer heel anders uitzagen dan de bedoeling was.
+
+### advanced layout 8
+Dit is geloof ik de eerste dat ik geen `grid-template-areas` meer heb gebruikt, maar echt alleen `grid-column` en `grid-row` ben gaan gebruiken. Ik weet eigenlijk ook niet of het veel zin heeft ze allebei te gebruiken, maar ik denk het eigenlijk niet. Ik had hier wel weer hetzelfde probleem met het roteren, dat de dimensies dan niet juist leken. 
+
 ![IMG_3013 normaal](https://github.com/lisagjh/layout-in-css/assets/131701505/25b8b8a0-6148-441f-95d3-603e05a772c3)
+
+### advanced layout 9
+Deze kwam naar mijn idee vrij veel over een met nummer 8, heb alleen wat posities verandert en een `border-radius` van 50% toegevoegd.
