@@ -24,7 +24,9 @@ Bij deze layout heb ik `display: flex` gebruikt, aangezien je hier alleen over e
 ![IMG_3009 kopie normaal](https://github.com/lisagjh/layout-in-css/assets/131701505/30e9a2a6-bb01-4d98-8d60-a40dff68cb1e)
 
 ### basic layout 3
-Bij deze heb ik wel weer grid moeten gebruiken. Ik heb 2 columns gebruikt en weer `grid-template-areas`
+Bij deze heb ik wel weer grid moeten gebruiken. Ik heb 2 columns gebruikt en weer `grid-template-areas`. 
 
+### basic layout 4
+Nogmaals gebruik gemaakt van `grid-template-areas`.
 
 ![IMG_3010 kopie normaal](https://github.com/lisagjh/layout-in-css/assets/131701505/d44db75a-16bb-4639-a3e4-76204679c7d7)
