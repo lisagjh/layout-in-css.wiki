@@ -1,17 +1,17 @@
-Voor deze deeltaak moeten we de layouts nabouwen die in de instructies van deze repo staan. Hier word onderscheid gemaakt tussen basic en advanced layouts. Hier zijn de basic te vinden.
+Voor deze deeltaak moeten we de layouts nabouwen die in de instructies van deze repo staan. Hier word onderscheid gemaakt tussen basic en advanced layouts. 
 
 ## Analyseren
 Voor elke layout heb ik gekeken naar de opbouw, naar welk element waar staat. 
 
 ## Ontwerpen
 Daarna heb ik elke keer een schets gemaakt. Hier heb ik in geschreven wat de header, nav, main en footer zijn. (alleen niet bij de eerste 2). Daarna heb ik er een grid overheen getekent.
+Ik denk dat een van de belangrijkste dingen die ik heb geleerd van deze opdracht is het belang van schetsen. Het schetsen van de grids over de layout heen heeft mij heel erg geholpen. 
 
 ## Bouwen
 Met de schets en de grid die daarover heen getekend is ben ik de layouts na gaan bouwen. Ik heb hier elke keer zoveel mogelijk gekeken naar hoeveel rows en columns er getekend staan. De eerste paar vond ik vrij lastig. Ik heb nog niet heel veel met grid gewerkt, en zeker niet op deze manier. Met behulp van Anne en een tweedejaars ben ik het wel vrij snel gaan begrijpen. Ook liet een tweedejaars bij een aantal van de eerste advanced layouts zijn versie van vorig jaar zien. Dit hielp ook heel erg. 
 
 ## Integreren en testen
 Ik heb bijna elke keer nadat ik een layout af had, de commit gepusht in github met de naam van de layout als update message.
-Ik denk dat een van de belangrijkste dingen die ik heb geleerd van deze opdracht is het belang van schetsen. Het schetsen van de grids over de layout heen heeft mij heel erg geholpen. 
 
 
 ***
